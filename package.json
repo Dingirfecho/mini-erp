@@ -1,0 +1,10 @@
+{
+  "name": "mini-erp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mini ERP para distribuidoras, 100 % en n8n",
+  "scripts": {
+    "test": "node test/flujo.test.js",
+    "instalar": "scripts/instalar.sh"
+  }
+}
